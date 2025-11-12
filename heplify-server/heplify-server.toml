@@ -1,0 +1,3 @@
+CustomHeader          = ["X-CALLID"]
+ForceALegID           = true
+AlegIDs               = ["X-CALLID"]
